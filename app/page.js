@@ -99,6 +99,22 @@ export default function Home() {
                       <Image src={'/nextjs.svg'} height={30} width={30} alt={'nextjs icon'}/>
                       <Image src={'/tailwind.svg'} height={30} width={30} alt={'tailwind icon'}/>
                   </div>
+
+                  <div className="w-full h-[1px] bg-gradient-to-r my-12 from-transparent via-gray-500 to-transparent"></div>
+
+
+                  <h2 className={'text-cyan-700'}>
+                      Docu-chat
+                  </h2>
+                  <div>
+                      An internal AI tool that is similar to ChatGPT. AI has access to an internal corpus of reports. User can also upload their own document to be processed by the AI.
+                  </div>
+                  <div className={'flex flex-row gap-4'}>
+                      <Image src={'/ts.svg'} height={30} width={30} alt={'ts icon'}/>
+                      <Image src={'/postgresql.svg'} height={30} width={30} alt={'postgresql icon'}/>
+                      <Image src={'/nextjs.svg'} height={30} width={30} alt={'nextjs icon'}/>
+                      <Image src={'/python.svg'} height={30} width={30} alt={'python icon'}/>
+                  </div>
               </div>
 
           </div>
