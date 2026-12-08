@@ -1,6 +1,7 @@
 /** @type {import('tailwindcss').Config} */
 module.exports = {
-    darkMode: ["class"],
+    // Dark mode follows the visitor's system setting (prefers-color-scheme).
+    darkMode: "media",
     content: [
     "./pages/**/*.{js,ts,jsx,tsx,mdx}",
     "./components/**/*.{js,ts,jsx,tsx,mdx}",
@@ -9,7 +10,8 @@ module.exports = {
   theme: {
   	extend: {
   		fontFamily: {
-  			mono: ['var(--font-roboto-mono)']
+  			sans: ['var(--font-inter)', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+  			mono: ['var(--font-roboto-mono)', 'ui-monospace', 'monospace']
   		},
   		colors: {
   			background: 'hsl(var(--background))',
