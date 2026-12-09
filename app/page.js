@@ -1,5 +1,6 @@
 import Image from "next/image";
 
+import ProjectGallery from "@/components/project-gallery";
 import { contactLinks, education, experience, featuredProjects, moreProjects, skills } from "@/lib/resume";
 
 // Dark mode follows the visitor's system setting (Tailwind `darkMode: "media"`), so every
@@ -15,22 +16,8 @@ function SectionLabel({ children }) {
 
 function Media({ project, wide = false }) {
   const shape = wide ? "aspect-[2/1]" : "aspect-[16/10]";
-  if (project.image) {
-    return (
-      <div
-        className={`${shape} flex flex-col overflow-hidden rounded-2xl bg-neutral-100 px-6 pt-6 dark:bg-neutral-900 md:px-10 md:pt-10`}
-      >
-        <Image
-          src={project.image.src}
-          width={project.image.width}
-          height={project.image.height}
-          alt={`Screenshot of ${project.name}`}
-          sizes={wide ? "(min-width: 768px) 820px, 100vw" : "(min-width: 768px) 400px, 100vw"}
-          priority={wide}
-          className="min-h-0 w-full flex-1 rounded-t-lg object-cover object-top shadow-[0_10px_40px_rgba(0,0,0,0.10)] ring-1 ring-black/5 transition duration-500 ease-out group-hover:-translate-y-1.5 dark:brightness-90 dark:ring-white/10"
-        />
-      </div>
-    );
+  if (project.images?.length) {
+    return <ProjectGallery name={project.name} images={project.images} wide={wide}/>;
   }
   return (
     <div

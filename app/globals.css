@@ -6,6 +6,10 @@
   color-scheme: light dark;
 }
 
+html:has(dialog[open]) {
+  overflow: hidden;
+}
+
 @layer base {
   :root {
     --background: 0 0% 100%;
